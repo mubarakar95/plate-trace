@@ -15,9 +15,8 @@ A speed-camera-style pipeline in Python:
 **frame → detect plate → OCR plate text → track across frames →
 estimate speed → overspeed event**
 
-![Speed camera capture](assets/speed_camera_capture.png)
-
-![Demo](assets/demo.gif)
+Demo video is attached to the LinkedIn post. Binary assets are kept
+out of this repo snapshot.
 
 Built by [Mubarak Abdul Rahim](https://linkedin.com/in/mubarakar95) ·
 [Portfolio](https://mubarakar.pages.dev)
