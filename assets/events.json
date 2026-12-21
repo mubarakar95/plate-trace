@@ -1,0 +1,9 @@
+[
+  {
+    "plate": "SHJ 90534",
+    "estimated_speed_kmh": 117.4,
+    "limit_kmh": 100,
+    "timestamp_s": 0.43,
+    "source": "synthetic demo scene"
+  }
+]

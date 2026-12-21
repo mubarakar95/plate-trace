@@ -1,0 +1,22 @@
+{
+  "mode": "edge, on-device, plate detector only, no cloud",
+  "model_mb": 12.1,
+  "frames_processed": 91,
+  "frames_skipped_by_motion_gate": 0,
+  "avg_detect_ms_this_cpu": 64.4,
+  "gate_log_entries": [
+    {
+      "plate": "L856FS",
+      "plate_masked": "L8\u2022\u2022\u2022FS",
+      "confidence": 0.65,
+      "first_seen_s": 4.9
+    },
+    {
+      "plate": "MG20EK0",
+      "plate_masked": "MG\u2022\u2022\u2022K0",
+      "confidence": 0.59,
+      "first_seen_s": 10.0
+    }
+  ],
+  "note": "detect ms measured on this server CPU, a Pi will be slower; measure on the target device before claiming fps"
+}

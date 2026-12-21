@@ -1,0 +1,5 @@
+.venv-real/
+real/
+__pycache__/
+*.pyc
+assets/gate_log.db

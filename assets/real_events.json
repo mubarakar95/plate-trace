@@ -1,0 +1,58 @@
+{
+  "source": "Traffic on a cobbled street, Ljubljana \u2014 Sounds of Changes, CC BY via Wikimedia Commons",
+  "processed_frames": 91,
+  "vehicle_tracks": 15,
+  "plate_tracks": [
+    {
+      "track_id": 1,
+      "frames_tracked": 7,
+      "ocr_masked": "",
+      "ocr_raw_length": 0,
+      "movement_px_per_s": 78.5
+    },
+    {
+      "track_id": 3,
+      "frames_tracked": 66,
+      "ocr_masked": "",
+      "ocr_raw_length": 0,
+      "movement_px_per_s": 5.6
+    },
+    {
+      "track_id": 4,
+      "frames_tracked": 13,
+      "ocr_masked": "LM\u2022\u2022\u20226S",
+      "ocr_raw_length": 5,
+      "movement_px_per_s": 280.6
+    },
+    {
+      "track_id": 7,
+      "frames_tracked": 17,
+      "ocr_masked": "NG\u2022\u2022\u2022X0",
+      "ocr_raw_length": 7,
+      "movement_px_per_s": 255.0
+    }
+  ],
+  "gate_log": [
+    {
+      "plate_masked": "unread",
+      "first_seen_s": 3.6,
+      "last_seen_s": 4.8
+    },
+    {
+      "plate_masked": "unread",
+      "first_seen_s": 4.9,
+      "last_seen_s": 14.4
+    },
+    {
+      "plate_masked": "LM\u2022\u2022\u20226S",
+      "first_seen_s": 4.9,
+      "last_seen_s": 6.6
+    },
+    {
+      "plate_masked": "NG\u2022\u2022\u2022X0",
+      "first_seen_s": 10.0,
+      "last_seen_s": 12.4
+    }
+  ],
+  "speed_note": "px/s only, km/h needs camera calibration"
+}
